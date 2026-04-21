@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>检查报告详情</title>
+    <style>
+        /* 模拟图片中的字体风格 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "STHeiti", sans-serif;
+            color: #333;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 顶部标题栏 */
+        .header {
+            background-color: #fff;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 15px;
+            position: relative;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .header .close-icon {
+            font-size: 24px;
+            color: #666;
+            font-weight: 300;
+        }
+
+        .header .title {
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .header .more-icon {
+            font-size: 20px;
+            letter-spacing: 2px;
+            color: #333;
+        }
+
+        /* 主体内容区 */
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* 报告大标题 */
+        .report-main-title {
+            font-size: 26px;
+            color: #777;
+            margin-top: 25px;
+            margin-bottom: 5px;
+            font-family: "STKaiti", "KaiTi", serif; /* 尝试匹配手写感 */
+        }
+
+        .sub-location {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        /* 详情列表 */
+        .report-section {
+            background-color: #fff;
+            width: 100%;
+            padding: 15px 20px;
+            box-sizing: border-box;
+        }
+
+        .time-row {
+            font-size: 15px;
+            color: #bbb;
+            margin-bottom: 20px;
+        }
+
+        .item-group {
+            margin-bottom: 25px;
+        }
+
+        .label {
+            font-size: 18px;
+            color: #333;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .value {
+            font-size: 16px;
+            color: #666;
+            min-height: 24px;
+        }
+
+        .result-text {
+            color: #888;
+            font-family: "STKaiti", "KaiTi", serif;
+            font-size: 17px;
+        }
+
+        /* 底部温馨提示 */
+        .footer-tips {
+            padding: 30px 25px;
+            color: #444;
+            line-height: 1.6;
+            font-size: 18px;
+            font-family: "STKaiti", "KaiTi", serif;
+        }
+
+        /* 左下角悬浮按钮 */
+        .fab {
+            position: fixed;
+            bottom: 40px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: #fff;
+            border: 2px solid #5a87a3;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .fab::before {
+            content: "+";
+            font-size: 35px;
+            color: #5a87a3;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="close-icon">×</div>
+        <div class="title">检查报告详情</div>
+        <div class="more-icon">•••</div>
+    </div>
+
+    <div class="content">
+        <div class="report-main-title">常规心电图</div>
+        <div class="sub-location">心电图室[总院]</div>
+
+        <div class="report-section">
+            <div class="time-row">发布时间：2023-08-08 09:03:11</div>
+            
+            <div class="item-group">
+                <div class="label">检查描述：</div>
+                <div class="value"></div>
+            </div>
+
+            <div class="item-group">
+                <div class="label">检查所见：</div>
+                <div class="value"></div>
+            </div>
+
+            <div class="item-group">
+                <div class="label">检查结果：</div>
+                <div class="value result-text">
+                    1、窦性心律 2、不完全性右束支阻滞
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-tips">
+            温馨提示：如报告结果中无文字内容，请您到医院领取纸质版检查报告
+        </div>
+    </div>
+
+    <div class="fab"></div>
+
+</body>
+</html>
